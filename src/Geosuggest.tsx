@@ -46,12 +46,12 @@ export default class GeoSuggest extends React.Component<Props, State> {
   /**
    * The autocomple service to get suggests
    */
-  autocompleteService: google.maps.places.AutocompleteService | null = null;
+  autocompleteService: google.maps.places.AutocompleteSuggestion | null = null;
 
   /**
    * The places service to get place details
    */
-  placesService: google.maps.places.PlacesService | null = null;
+  placesService: google.maps.places.Place | null = null;
 
   /**
    * The sessionToken service to use session based monetization
@@ -165,8 +165,8 @@ export default class GeoSuggest extends React.Component<Props, State> {
     }
     this.googleMaps = googleMaps;
 
-    this.autocompleteService = new googleMaps.places.AutocompleteService();
-    this.placesService = new googleMaps.places.PlacesService(
+    this.autocompleteService = new googleMaps.places.AutocompleteSuggestion();
+    this.placesService = new googleMaps.places.Place(
       document.createElement('div')
     );
     this.sessionToken = new googleMaps.places.AutocompleteSessionToken();

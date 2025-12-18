@@ -74,7 +74,7 @@ export default function googleStub() {
       },
       LatLng: () => true,
       places: {
-        AutocompleteService() {
+        AutocompleteSuggestion() {
           return {
             getPlacePredictions: predictionStub
           };
@@ -84,7 +84,7 @@ export default function googleStub() {
             token: 'token'
           };
         },
-        PlacesService() {
+        Place() {
           return {
             getDetails: placesStub
           };

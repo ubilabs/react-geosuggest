@@ -1012,8 +1012,8 @@ var Geosuggest = (function (React) {
                 return;
             }
             this.googleMaps = googleMaps;
-            this.autocompleteService = new googleMaps.places.AutocompleteService();
-            this.placesService = new googleMaps.places.PlacesService(document.createElement('div'));
+            this.autocompleteService = new googleMaps.places.AutocompleteSuggestion();
+            this.placesService = new googleMaps.places.Place(document.createElement('div'));
             this.sessionToken = new googleMaps.places.AutocompleteSessionToken();
             this.geocoder = new googleMaps.Geocoder();
         };
